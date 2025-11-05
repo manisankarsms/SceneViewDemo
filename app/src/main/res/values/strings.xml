@@ -1,0 +1,15 @@
+<resources>
+    <!--    <string name="app_name">SceneViewDemo</string>-->
+    <string name="app_name">STL Measurement</string>
+    <string name="load_stl">Load STL</string>
+    <string name="measurements">Measurements</string>
+    <string name="width">Width</string>
+    <string name="height">Height</string>
+    <string name="depth">Depth</string>
+    <string name="volume">Volume</string>
+    <string name="surface_area">Surface Area</string>
+    <string name="diagonal">Diagonal</string>
+    <string name="triangles">Triangles</string>
+    <string name="loading">Loading...</string>
+    <string name="error_loading">Error loading STL file</string>
+</resources>
